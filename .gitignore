@@ -1,0 +1,11 @@
+build/
+esp/
+managed_components/
+local_esp
+dependencies.lock
+sdkconfig.old
+.claude
+.vscode
+# WiFi credentials — never commit
+**/wifi_config.h
+*-backups
